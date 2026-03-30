@@ -1,0 +1,11 @@
+torch
+torchvision
+numpy
+pandas
+opencv-python
+scikit-image
+scipy
+tqdm
+kaggle
+segmentation-models-pytorch
+timm

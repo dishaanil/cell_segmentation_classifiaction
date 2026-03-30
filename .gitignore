@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pth
+*.zip
+.kaggle/
+data_folder/
+val/
+submission.csv
+.ipynb_checkpoints/
+.DS_Store
